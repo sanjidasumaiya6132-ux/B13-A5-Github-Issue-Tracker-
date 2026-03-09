@@ -1,0 +1,24 @@
+.issue-card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.issue-card:hover {
+    transform: translateY(-5px);
+}
+
+.active-tab {
+    background-color: #2563eb !important;
+    color: white !important;
+}
+
+.tab-btn {
+    transition: all 0.3s ease;
+}
+
+
+.border-t-green-500 { border-top-color: #22c55e !important; }
+.border-t-purple-500 { border-top-color: #a855f7 !important; }
+
+.modal-box::-webkit-scrollbar {
+    display: none;
+}
